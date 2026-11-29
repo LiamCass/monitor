@@ -2,3 +2,7 @@
 :{$GRAFANA_PORT} {
 	reverse_proxy grafana:{$GRAFANA_PORT}
 }
+
+:{$PROMETHEUS_PORT} {
+	reverse_proxy prometheus:{$PROMETHEUS_PORT}
+}

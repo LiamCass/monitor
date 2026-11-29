@@ -7,6 +7,7 @@ services:
     image: ${PROMETHEUS_IMAGE}
     container_name: prometheus
     profiles: [prometheus,all]
+    expose: ["${PROMETHEUS_PORT}"]
     env_file: .env
     entrypoint: ["/bin/sh", "/etc/prometheus/entrypoint.sh"]
     command:

@@ -1,4 +1,4 @@
-# monitor/database/prometheus/prometheus.template.yml
+# monitor/database/prometheus/config.template.yml
 global:
   scrape_interval: 15s
 
